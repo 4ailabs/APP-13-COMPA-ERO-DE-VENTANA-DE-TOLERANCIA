@@ -1,0 +1,5 @@
+{
+  "name": "Compañero de Ventana de Tolerancia",
+  "description": "Una aplicación interactiva para monitorear, registrar y regular el estado del sistema nervioso, basada en el modelo de la Ventana de Tolerancia.",
+  "requestFramePermissions": []
+}
